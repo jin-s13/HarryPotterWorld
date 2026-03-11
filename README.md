@@ -1,6 +1,6 @@
 # 🧙‍♂️ 霍格沃茨魔法世界
 
-![游戏首页截图](public/assets/screenshot.png)
+![游戏首页截图](assets/screenshot.png)
 
 一个基于哈利波特IP的互动小游戏集合，包含学院测试、魔杖测试、呼神守卫、咒语大全等多个魔法主题功能。
 

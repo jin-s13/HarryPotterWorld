@@ -1,8 +1,12 @@
 # 🧙‍♂️ 霍格沃茨魔法世界
 
+![霍格沃茨魔法世界](https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=hogwarts%20castle%20magic%20wizard%20world%20banner%20golden%20purple%20night%20sky%20stars%20harry%20potter%20style%20wide%20screen&image_size=landscape_16_9)
+
 一个基于哈利波特IP的互动小游戏集合，包含学院测试、魔杖测试、呼神守卫、咒语大全等多个魔法主题功能。
 
 ## ✨ 功能特性
+
+![功能预览](https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=harry%20potter%20game%20interface%20screenshot%20magic%20ui%20golden%20purple%20theme%20four%20houses%20wands%20spells%20display&image_size=landscape_16_9)
 
 ### 🎮 核心游戏
 1. **学院帽测试** - 通过回答8个问题，测试你属于霍格沃茨四大学院中的哪一个
@@ -141,3 +145,7 @@ MIT License
 
 1. 本项目仅作为学习和娱乐用途，哈利波特相关版权归华纳兄弟和J.K.罗琳所有。
 2. 本项目代码完全由AI生成，除项目说明文档/需求文档以外，不包含任何人工编写的部分。
+
+## 致谢：本项目的灵感来源
+1. 魔法工具集（https://wizard-tool.com/index.html）
+2. 哈利波特分院测试（https://harry-potter-house-quiz.org/zh）

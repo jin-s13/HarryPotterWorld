@@ -1,12 +1,10 @@
 # 🧙‍♂️ 霍格沃茨魔法世界
 
-![霍格沃茨魔法世界](https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=hogwarts%20castle%20magic%20wizard%20world%20banner%20golden%20purple%20night%20sky%20stars%20harry%20potter%20style%20wide%20screen&image_size=landscape_16_9)
+![游戏首页截图](public/assets/screenshot.png)
 
 一个基于哈利波特IP的互动小游戏集合，包含学院测试、魔杖测试、呼神守卫、咒语大全等多个魔法主题功能。
 
 ## ✨ 功能特性
-
-![功能预览](https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=harry%20potter%20game%20interface%20screenshot%20magic%20ui%20golden%20purple%20theme%20four%20houses%20wands%20spells%20display&image_size=landscape_16_9)
 
 ### 🎮 核心游戏
 1. **学院帽测试** - 通过回答8个问题，测试你属于霍格沃茨四大学院中的哪一个
